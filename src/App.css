@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: light --default;
+  /* Add other configurations here if needed */
+}
+
+.navContainer{
+background-color: #223069;
+}
+
+.navYellow{
+    background-color: #FFE31A ;
+}
